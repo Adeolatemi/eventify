@@ -1,0 +1,39 @@
+/* ✔️ imports must always come first */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&display=swap');
+
+/* ✔️ Tailwind layers must come after imports */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* If you have AG font files, import them here:
+@font-face {
+  font-family: 'AG';
+  src: url('/fonts/AG-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+*/
+
+:root {
+  --bg-dark: #0A0A0A;
+  --gold: #FBBD23;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background: var(--bg-dark);
+  color: #EFEFEF;
+  font-family: 'ag', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
