@@ -4,38 +4,35 @@ import bgImage from "../../assets/images/couple_pic.jpg";
 export default function HeroSection() {
   return (
     <section
-      className="relative w-full h-[1200px] md:h-[1300px] text-white flex items-start justify-center"
+      className="relative w-full pt-[140px] h-[1200px] md:h-[1300px] text-white flex items-start justify-center"
       style={{
         backgroundImage: `url(${bgImage})`,
         backgroundSize: "cover",
         backgroundPosition: "center",
       }}
     >
-      {/* Dark overlay */}
-      <div className="absolute inset-0 bg-black/45"></div>
+      {/* OVERLAY */}
+      <div className="absolute inset-0 bg-black/45 z-0"></div>
 
       {/* CONTENT */}
-      <div className="relative z-10 flex flex-col items-center mt-[180px] px-4 w-full">
+      <div className="relative z-10 flex flex-col items-center mt-[120px] px-4 w-full">
 
-        {/* Badge */}
-        <div className="px-5 py-2 rounded-full bg-white/10 border border-gold text-[14px] font-medium text-gold backdrop-blur-md mb-6">
+        <div className="px-5 py-2 rounded-full bg-white/10 border border-gold text-[14px] text-gold backdrop-blur-md mb-6">
           #1 Event Platform in Africa
         </div>
 
-        {/* Heading */}
         <h1 className="font-display text-center text-[50px] md:text-[72px] leading-[1.2] font-bold mb-6">
           <span className="text-gold">Plan.</span>{" "}
           <span className="text-white">Book.</span>{" "}
           <span className="text-gold">Celebrate.</span>
         </h1>
 
-        {/* Subtext */}
         <p className="text-center text-[18px] md:text-[20px] text-gray-200 leading-relaxed max-w-[780px] mb-10">
           Connect with verified event professionals across Africa. From intimate
           gatherings to grand celebrations, we make every event unforgettable.
         </p>
 
-        {/* Buttons */}
+        {/* BUTTONS */}
         <div className="flex items-center gap-5 mb-16">
           <button className="px-8 py-3 bg-gold text-dark rounded-lg font-semibold text-[16px] shadow-md hover:brightness-95 transition">
             Get Started
@@ -74,9 +71,10 @@ export default function HeroSection() {
           <button className="px-8 py-3 bg-gold text-dark font-semibold rounded-lg hover:brightness-95 transition">
             Search
           </button>
+
         </div>
 
-        {/* STATISTICS SECTION */}
+        {/* STATS */}
         <div className="flex items-center justify-center gap-24 text-center">
 
           <div>
@@ -95,6 +93,7 @@ export default function HeroSection() {
           </div>
 
         </div>
+
       </div>
     </section>
   );
